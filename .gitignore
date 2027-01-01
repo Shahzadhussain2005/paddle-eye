@@ -1,0 +1,18 @@
+# Dataset (CC BY-NC-SA, large): never commit
+data/
+outputs/
+*.mp4
+# Model weights
+weights/
+*.pt
+*.pth
+*.pth.tar
+*.onnx
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+# External code
+third_party/

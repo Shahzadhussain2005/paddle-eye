@@ -1,0 +1,9 @@
+numpy>=2.0
+opencv-python>=4.10
+pytest>=8.0
+pyyaml
+torch
+onnx
+onnxscript
+onnxruntime-directml; sys_platform == "win32"
+onnxruntime; sys_platform != "win32"
